@@ -13,7 +13,7 @@
 
 
 
-Mum came over to my repair corner one late January afternoon. It was beastly, really hot and sticky, even with the window open and a breeze blowing through. Sarah had finally given up steaming garments and was actually sitting with Tahlia learning about the overlocker.
+Mum came over to the repair corner one late January afternoon. It was beastly, really hot and sticky, even with the window open and a breeze blowing through. Sarah had finally given up steaming garments and was actually sitting with Tahlia learning about the overlocker.
 
 "I just wanted you to know that I think you've really made a nice change to your appearance, Charlie," she said softly. I could feel my cheeks go a bit hot.
 
@@ -21,7 +21,7 @@ Mum came over to my repair corner one late January afternoon. It was beastly, re
 
 "Sarah noticed too." Her smile went wide. "Big improvement! Her words, Charlie."
 
-
+I couldn't think of anything to say.
 
 
 
