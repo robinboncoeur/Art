@@ -181,7 +181,25 @@ It must have showed on my face.
 
 "What is it?"
 
-"Celeste—" I stopped.
+"Celeste—" I stopped, confused.
+
+*How to even ask this?*
+
+
+...
+
+
+
+<hr class="section-break strong" />
+
+[![Wardrobe][Brc01]{ .artC width="1100" }][Brc01]
+
+<hr class="section-break strong" />
+
+
+
+
+
 
 
 
