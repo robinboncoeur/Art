@@ -7950,7 +7950,7 @@ I still had no idea how to explain confidence to Charlie.
 
 
 
-## 33 *Being Written*
+## 33 [The Lining was Loose](W_Edits2.md)
 
 
 <div class="music-card music-card--with-art">
@@ -7969,7 +7969,7 @@ Time of year: Mid November (closing down on Celeste's birthday, the 21st)
 -->
 
 
-[*Being Written...* 23-Nov-2026](W_Edits2.md)
+[*Being Written...* 2nd-Dec-2026](W_Edits2.md)
 
 
 
