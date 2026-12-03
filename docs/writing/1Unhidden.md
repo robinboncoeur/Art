@@ -7950,7 +7950,303 @@ I still had no idea how to explain confidence to Charlie.
 
 
 
-## 33 [The Lining was Loose](W_Edits2.md)
+## 33 The Lining Was Loose
+
+[ *Charlie* ]
+
+I pushed the door to Wardrobe open with my bum, one of the more elaborate palace gowns in my arms. I placed the dress carefully on my repair table and glanced at my notes.
+
+It had been an emergency call. They needed the gown back that arvo.
+
+I promised nothing.
+
+A few metres of thread remained on a bobbin that matched the colour of the lining. It would have to be enough. I couldn't stuff this up, however: with that amount of thread I only had one go.
+
+The lining had pulled free near the waist as well as at the bottom of one of the armholes. It reminded me of another dress I'd worked on a week or so earlier. Almost exactly the same issues.
+
+I heard Wardrobe's door open and watched Mum come in, her tote on her arm. She shot me a quick smile before disappearing into the tearoom.
+
+I turned the dress inside out. We'd designed in enough seam allowance to make repairs less of a drama.
+
+"Did you bring me an iced latte?" I heard Sarah say.
+
+"Of course!"
+
+Mum beamed at her from the door of the tearoom.
+
+*"Hello, girls."*
+
+No one spoke those words, and yet, they hung in the air like perfume.
+
+Something about their voices made me feel unusually happy.
+
+I pressed my lips together, and carefully measured the length of the separation. Pressed the material in the way I'd seen Mara do a thousand times, and selected a needle from my pincushion. Checked for ease, then, using common white thread, began basting.
+
+Mum was telling Sarah about the time we'd visited Dad's parents, when he was mostly still at home in the evenings.
+
+"And we'd barely gotten past the initial 'hello' when—"
+
+Sarah was already laughing — she saw where Mum was going with this.
+
+And I stopped stitching. 
+
+I'd felt — something. 
+
+Something strong.
+
+*Hello.*
+
+I glanced at them. Mum had her hand on Sarah's arm.
+
+I blinked and felt something else.
+
+Happiness for them. 
+
+I tucked my head down and focused on my basting.
+
+Turned the dress right side out.
+
+Tested the armhole.
+
+*Nope.*
+
+I'd stitched the lining too tight.
+
+I puffed and turned the dress back inside out, undid the basting and started over.
+
+I was just about ready to turn the dress right side out again when Celeste appeared at my table.
+
+"Have you had morning tea?"
+
+"I'm good, Celeste. They're kind of keen to get this dress back."
+
+The look in her eyes told me she wasn't buying it.
+
+"Their urgency isn't yours," she said. "We don't work that way, here."
+
+"But they said—"
+
+"They're *allowed* to say whatever." She took the dress carefully from my hands. "What did *you* say?"
+
+"Nothing."
+
+"Ideal."
+
+I followed her to the tearoom. Leah brushed past us as we entered and I turned to watch her receding back. 
+
+Celeste flicked on the kettle and turned to me.
+
+"Something get your interest?"
+
+I could feel my face heat up. 
+
+"It's just — her perfume."
+
+Celeste's eyes said curious.
+
+"What about it?"
+
+"I dunno."
+
+"Pretty?"
+
+I tipped my head.
+
+"Yeah." My voice was small.
+
+The kettle bubbled furiously.
+
+"Tea or coffee, Charlie?"
+
+I had just settled back into my little corner and picked up the dress again when I heard Sarah say:
+
+"Why aren't you using a sewing machine for those repairs?"
+
+I felt my back stiffen slightly — until I looked at her face.
+
+*She's just asking.*
+
+I held the gown up so she could see the basting and the armhole.
+
+"Have a look, Sarah?"
+
+She stepped closer and peered at the armhole.
+
+"See this section here?"
+
+I pointed with my needle.
+
+"I have to avoid catching the outside of the dress," I continued. "I'd have to undo too much of the dress to get to that with a machine."
+
+She seemed to get it.
+
+"Right!"
+
+I saw her glance over at Mum, who was smiling at me.
+
+I redid the basting. This time, the outside of the dress took tension first, and I threaded my needle with the coloured thread.
+
+I worked quickly, so quickly, in fact, that just as I was finishing, I pricked myself with the needle, something I hadn't done in ages.
+
+Mum saw it happen.
+
+Because: Mum.
+
+"Did you get any blood on the gown?"
+
+I shook my head, my finger in my mouth, as I turned the gown the best I could with the other hand.
+
+"Go wash your hands. Carefully," she said firmly as she went into the tearoom for some sticking plaster.
+
+"I feel like an idiot," I said to no one in particular.
+
+Leah walked by with a giggle.
+
+"Because of a needle prick?"
+
+"No, because I rushed it."
+
+I could feel Mara's eyes on me — they had this look. She didn't ever need to say anything when she had that look.
+
+And again, that perfume.
+
+*Pretty.*
+
+---
+
+Neither Celeste nor I felt like cooking, so we made ramen noodles. Dressed them up a bit with diced hard-boiled eggs and finely chopped shallots. I was slowly stirring the noodles in my bowl, waiting for it all to cool down a bit.
+
+"You seem really quiet tonight."
+
+Celeste was right. I had this question burning in my brain.
+
+It must have shown on my face.
+
+"Aw, it's nothing."
+
+She shrugged.
+
+"Let me know when it turns into something." 
+
+I couldn't hold it in any longer.
+
+"Celeste—" I stopped, confused.
+
+*How to even ask this?*
+
+She leaned her cheek against her fist.
+
+Waited.
+
+"Okay, so have you ever had someone say something totally random that, like, made your head feel like it was going to explode?"
+
+She frowned.
+
+"That sounds serious—"
+
+"No-no-no," I broke in, then stopped. "Sorry, didn't mean to interrupt. I meant, 'explode', but in a *good* way."
+
+Her frown melted into confusion.
+
+"I don't get it."
+
+I closed my eyes for a moment. This was going to be harder than I thought.
+
+"So, like, have you ever heard random words — just someone talking, not even at you — that basically blew your mind?"
+
+A quick frown.
+
+"No."
+
+I stared at my soup.
+
+*This was hopeless.*
+
+"What words did you hear, Charlie?"
+
+I slowly looked up.
+
+"You're going to think this is nuts."
+
+"Try me."
+
+I thought for a moment.
+
+"Do you remember—" I paused, pressing my fist against my lips. "That day my Mum came to work and said 'hello'."
+
+Celeste's face was impassive.
+
+"Your Mum says that every morning, Charlie."
+
+"Yeah but—"
+
+I stopped again. Celeste's face had changed.
+
+Understanding something.
+
+"That day you blushed." Her eyebrows rose a tiny fraction. "Yes?"
+
+Heat climbed unbidden into my cheeks.
+
+Celeste leaned back in her chair.
+
+"So, why did you blush?"
+
+I couldn't look at her, but slowly stirred my noodles, staring at nothing.
+
+"Charlie?"
+
+My spoon scraped against the soup bowl.
+
+*I had to say something.*
+
+"It was, um, how it made me feel."
+
+Celeste peered at me.
+
+"A random 'hello' can make you feel—"
+
+"'Hello, *girls*'."
+
+*There, I'd said it.*
+
+I looked up. 
+
+Celeste was regarding me, her lips in a gentle smile and her chin resting against her folded hands.
+
+Her brow creased momentarily.
+
+"Were you embarrassed?"
+
+I shook my head.
+
+"So, what *did* you feel?" she pressed.
+
+My eyes drifted away from her.
+
+"Happy."
+
+"Happy."
+
+The word felt silly now, almost ridiculous. 'Happy' didn't — couldn't! — even come close to describing the head rush I'd felt. I didn't think there *was* a word that could.
+
+My mouth went sideways.
+
+"Yeah."
+
+We finished our noodles in silence.
+
+<hr class="section-break strong" />
+
+
+
+
+
+
+
+
+
+## 34 [Next](W_Edits2.md)
 
 
 <div class="music-card music-card--with-art">
