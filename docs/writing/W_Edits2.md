@@ -9,6 +9,123 @@
 
 [ *Leah* ]
 
+Charlie was sitting in the corner of the tearoom on his laptop. Which was weird because everyone else was out in the reception area having morning tea. In the reception area there was a nice breeze through the windows. The tearoom was dark and stuffy.
+
+He eyed me briefly as I came in, then turned back to his laptop.
+
+"Why aren't you having morning tea with the others?"
+
+He didn't look up.
+
+"I'm sort of working on this piece."
+
+"May I see?"
+
+He leaned back in his chair and turned the laptop to face me.
+
+"You still use MuseScore?" I said with a grin.
+
+"It's free."
+
+"Yeah, but I would have thought you'd be moving up to a more serious app, like Sibelius or something."
+
+He shrugged.
+
+"I'm saving up." He pointed at the screen. "It's this bit, in the *clarinets*, wouldn't you know."
+
+He did that cute Charlie sideways smile.
+
+I had a look.
+
+"Looks okay to me."
+
+"Yeah, but when everyone is playing, the clarinet disappears."
+
+"That's not good." I looked at the phrase again. "Did you try it in another register?"
+
+Sarah appeared just then at the door.
+
+"What are you two doing in here? Morning tea is waiting."
+
+Charlie quickly closed his laptop with a soft snap and slid it into his messenger bag.
+
+"Remember that first bit you played of the Finzi Clarinet Concerto?" he said to me as we made our way to the reception area.
+
+"You're not still on about that, are you?"
+
+"How could I forget? It was sick!"
+
+I felt a little thrill.
+
+"Thanks. So, what about it?"
+
+"So, right at the start, you played in three different registers." He handed me a cup with a teabag in it with one hand: in the other he held the kettle. His face wore a question mark.
+
+"Yes, please." He poured carfully. "So, what about it?"
+
+"It was like you were playing three different instruments. Each with its own, like, personality or something."
+
+Celeste had been listening to us from the door. She came over, cup in hand.
+
+"It's how it is in real life, isn't it?" she said.
+
+Charlie looked up from the hot cross buns on the table.
+
+"How do you mean?"
+
+"If I have to go to a business function, it's expected I look — corporate." She took a sip from her cup. "Hair, makeup, right down to the heels. The lot." 
+
+I nodded.
+
+"It's like you're a different person," I said.
+
+Charlie's face pinched a bit.
+
+"How is that remotely like—"
+
+"Same person, different look." I picked up a bun. "It changes you." I took a bite.
+
+Charlie looked puzzled.
+
+"That much?"
+
+"Look smart, be smart, a friend of mine once told me."
+
+Later, I had just finished ironing the new chemises when Charlie came over from his repair table. He glanced at my iron.
+
+"You safe with that thing?"
+
+I wanted to slap him.
+
+"Mara said I'm doing ironing until I've done every type of material in Wardrobe."
+
+He gave a single nod.
+
+"Changing the register brought the sound a bit more, but I'm going double that bit in the cors anglais."
+
+I couldn't resist.
+
+"Why not the oboe?"
+
+He scowled.
+
+"You know why."
+
+"So, you'll never score for oboe because you suck at it?"
+
+He didn't say anything.
+
+"You don't have any brass in that piece. Why?"
+
+He gave me a 'never-occurred-to-me' look.
+
+"I might add a bit for brass."
+
+"And for oboe."
+
+"Okay."
+
+
 
 
 ...
