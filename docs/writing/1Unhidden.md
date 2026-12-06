@@ -7950,7 +7950,16 @@ I still had no idea how to explain confidence to Charlie.
 
 
 
-## 33 The Lining Was Loose
+## 33 🧵 The Lining Was Loose 🪡
+
+<div class="music-card music-card--with-art">
+  <div class="music-content">
+    <audio controls preload="metadata" class="music-player">
+      <source src="https://media.seabrae.org/audio/cg/unhidden/Chapter33-Unhidden.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+</div>
 
 [ *Charlie* ]
 
@@ -8246,13 +8255,160 @@ We finished our noodles in silence.
 
 
 
-## 34 [Leah's Clarinet](W_Edits2.md)
+## 34 🎼 Leah's Clarinet
+
+<div class="music-card music-card--with-art">
+  <div class="music-content">
+    <audio controls preload="metadata" class="music-player">
+      <source src="https://media.seabrae.org/audio/cg/unhidden/Chapter33-Unhidden.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+</div>
+
+[ *Leah* ]
+
+Charlie was sitting in the corner of the tearoom on his laptop. Which was weird because everyone else was out in the reception area having morning tea. In the reception area, there was a nice breeze through the windows. The tearoom was dark and stuffy.
+
+He eyed me briefly as I came in, then turned back to his laptop.
+
+"Why aren't you having morning tea with the others?"
+
+He didn't look up.
+
+"I'm sort of working on this piece."
+
+"May I see?"
+
+He leaned back in his chair and turned the laptop to face me.
+
+"You still use MuseScore?" I said with a grin.
+
+"It's free."
+
+"Yeah, but I would have thought you'd be moving up to a more serious app, like Sibelius or something."
+
+He shrugged.
+
+"I'm saving up." He pointed at the screen. "It's this bit, in the *clarinets*, wouldn't you know."
+
+He did that cute Charlie sideways smile.
+
+I had a look.
+
+"Looks okay to me."
+
+"Yeah, but when everyone is playing, the clarinet disappears."
+
+"That's not good." I looked at the phrase again. "Did you try it in another register?"
+
+Just then, Sarah appeared at the door.
+
+"What are you two doing in here? Morning tea is waiting."
+
+Charlie quickly closed his laptop with a soft snap and slid it into his messenger bag.
+
+"Remember that first bit you played of the Finzi Clarinet Concerto?" he said to me as we made our way to the reception area.
+
+"You're not still on about that, are you?"
+
+"How could I forget? It was sick!"
+
+I felt a little thrill.
+
+"Thanks. So, what about it?"
+
+"So, right at the start, you played in three different registers." He handed me a cup containing a teabag: in the other hand he held the kettle. His face wore a question mark.
+
+"Yes, please." 
+
+He poured carefully. 
+
+"And?"
+
+"It was like you were playing three different instruments. Each with its own, like, personality or something."
+
+Celeste had been listening from the door. She came over, cup in hand.
+
+"Like, three personalities, Leah?"
+
+"Oh, definitely. At *least* three."
+
+"I keep my personalities in a dresser," Celeste said.
+
+Charlie looked up from the hot cross buns on the table.
+
+"In a dresser?"
+
+"Yup. Each different." She selected a bun. "Uni. Wardrobe. You haven't seen me at a business function, Charlie."
+
+I laughed. 
+
+"Oh, wow. Corporate Celeste!"
+
+"Right down to the makeup and heels." 
+
+Charlie's face pinched a bit.
+
+"How is that even remotely like—"
+
+"Same person, different look. It changes you." I took a bite of my bun.
+
+Charlie looked puzzled.
+
+"That much?"
+
+"'Look smart, be smart,' a friend of mine once told me." I grimaced at him. "Do these buns taste stale to you?"
+
+Later, I had just finished ironing the new chemises when Charlie came over from his repair table. He glanced at my iron.
+
+"You safe with that thing?"
+
+I wanted to slap him.
+
+"Mara said I'm doing ironing until I've done every type of material in Wardrobe."
+
+He gave a single nod.
+
+"Changing the register brought it out a bit more, but I'm going to double that bit in the cor anglais."
+
+I couldn't resist.
+
+"Why not the oboe?"
+
+He scowled.
+
+"You know why."
+
+"So, you'll never score for oboe because you suck at it?"
+
+He didn't say anything.
+
+"You don't have any brass in that piece. Why?"
+
+He gave me a 'never-occurred-to-me' look.
+
+"I might add a bit for brass."
+
+"And for oboe."
+
+"Okay."
+
+<hr class="section-break strong" />
+
+
+
+
+
+
+
+## 35 🧶 [--](W_Edits2.md)
 
 
 <div class="music-card music-card--with-art">
   <div class="music-content">
     <audio controls preload="metadata" class="music-player">
-      <source src="https://media.seabrae.org/audio/cg/unhidden/Chapter32-Unhidden.mp3" type="audio/mpeg">
+      <source src="https://media.seabrae.org/audio/cg/unhidden/Chapter35-Unhidden.mp3" type="audio/mpeg">
       Your browser does not support the audio element.
     </audio>
   </div>

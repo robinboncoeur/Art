@@ -107,7 +107,7 @@ Cinematic medium close-up portrait of a young woman with soft, natural features 
 <hr class="section-break strong" />
 
 <!--
-✈️ 🕊️ 🌫️ 🌿 🌷 🪜 ☕ 🧠 💻 ꧁ 🪷 🌷 🌸 🌺 🦩 ꧂ 🧺 🔐 💼 💻 💎 🩱 🥻✂ 🩸 💧👟 …
+✈️ 🕊️ 🌫️ 🌿 🌷 🪜 ☕ 🧠 💻 ꧁ 🪷 🌷 🌸 🌺 🦩 ꧂ 🧺 🔐 💼 💻 💎 🩱 🥻✂ 🩸 💧👟 🎼 …
 😄 🧵 💛 👭 💞 🖤 🍓 🌶 🚪 🔑 🛋 🫧 🌩 🌧 🧵 🪡 👗 👚 👜 👠 🩰 💄 💋 🎻 📒  🚺 ❤
 
 rsync -avh --progress --exclude='.DS_Store' ~/Desktop/toserver/ i5Seabrae:~/seamedia/public/audio/cg/
