@@ -117,15 +117,11 @@ I watched the fact land late. His eyes flicked around the room, taking in the si
 
 “Oh—" He groaned. “Oh, no. I thought this was— I mean, I—"
 
-Words spilled out in fragments, urgent and unhelpful.
-
-I was right: he was the wrong-door, off-with-the-pixies sort of lad, the kind who would apologise to a chair he bumped into.
+Words spilled out in fragments, urgent and unhelpful. I was right: he was the wrong-door, off-with-the-pixies sort of lad, the kind who would apologise to a chair he bumped into.
 
 He stared at me, holding the paper towel like evidence.
 
-I stepped a bit closer. 
-
-He shrank back into the sinks.
+I stepped a bit closer. He shrank back into the sinks.
 
 “Right then,” I said, my hands held like an orchestra conductor's during a soft passage. “Just. Stop. Breathe.”
 
@@ -147,7 +143,7 @@ He hesitated.
 
 “Chuck,” he said, then corrected himself with a quick frown. “Charles. Charles Rossignol.”
 
-“Rossignol.” I liked it: it had a nice ring. “French for: 'Nightingale'.”
+“Rossignol.” I liked it: it had a nice ring. “French for 'Nightingale'.”
 
 The look in his eyes was shifting to something like awe — it was time to move forward. I tilted my head toward the door. 
 
@@ -163,11 +159,11 @@ He nodded: quick, obedient. As he crossed the threshold he stopped, eyes flickin
 
 “My name’s—"
 
-“I know.” My lips formed the smallest grin. “Charlie suits you, though. Tell me if you hate it.”
+“I know.” My lips formed a small grin. “Charlie suits you, though. Tell me if you hate it.”
 
 He looked at me for a moment longer. Then he was gone, swallowed by the tide of students. I stood in the doorway a moment longer, staring at the door. 
 
-And thinking about his eyes, the way he looked at me. It wasn't really awe, nor was it attraction, or like anything boys wear when they see something appealing. His look was different.
+And thinking about his eyes, the way he looked at me. His look was just — different.
 
 I closed the door and filed him away.
 
@@ -205,7 +201,7 @@ Time of year: Late November
 
 [ *Celeste* ]
 
-The chalk scratched "Group Task" on the board and the social dance began. Pairs of eyes found each other and heads tipped in acknowledgement. I felt a small smile form as I turned slowly, scanning a classroom all doing the same thing, like a flock of birds turning as one body — instinct, cowardice, and the lazy relief of belonging. 
+As the chalk scratched "Group Task" on the board, the social dance began. Pairs of eyes found each other and heads tipped in acknowledgement. I felt a small smile form as I turned slowly, scanning a room full of classmates all doing the same thing, like a flock of birds turning as one body — instinct, cowardice, and the lazy relief of belonging. 
 
 A well-rehearsed ritual.
 
