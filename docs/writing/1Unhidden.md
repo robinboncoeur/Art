@@ -201,13 +201,25 @@ Time of year: Late November
 
 [ *Celeste* ]
 
-As the chalk scratched "Group Task" on the board, the social dance began. Pairs of eyes found each other and heads tipped in acknowledgement. I felt a small smile form as I turned slowly, scanning a room full of classmates all doing the same thing, like a flock of birds turning as one body — instinct, cowardice, and the lazy relief of belonging. 
+After writing "Group Task" on the board, Mr. Greeves tapped the chalk like it had personally offended him. 
+
+“Alright. You’ve all had your practice test. Some of you have expressed your feelings about it. Today, you’re going to make sense of it.”
+
+A few kids chuckled — not because it was funny, but because it was socially expedient.
+
+“Pairs,” he said, underlining the word twice. “Pick a question from the set. Solve it. Then produce a one-page explanation that someone else can follow." He turned back to the class. "If you can’t explain it, you don’t understand it.”
+
+Chairs scraped on the floor — the sound of the low panic of social arrangements. And the social dance began. Pairs of eyes found each other and heads tipped in acknowledgement. I felt a small smile form as I turned slowly, scanning a room full of classmates all doing the same thing, like a flock of birds turning as one body — instinct, cowardice, and the lazy relief of belonging. 
 
 A well-rehearsed ritual.
 
 Except one.
 
-I nearly missed him. He sat at the very back, almost invisible, eyes on no one, except very briefly scanning the room: quick, skittish, dropping whenever they came close to meeting anyone else's. Not asking, checking. He seemed to realise no one was going to choose him and his mouth tightened — resignation born of experience.
+I nearly missed him. 
+
+He sat at the very back, almost invisible, eyes on no one, except very briefly scanning the room: quick, skittish, dropping whenever they came close to meeting anyone else's. Not asking, checking. He seemed to realise no one was going to choose him and his mouth tightened — resignation born of experience.
+
+I looked at him more closely. He wasn’t particularly strange or unsightly. Yes, he was thin. And short — shorter than any of the other boys, which seemed to bother them more than it bothered him. His uniform shirt sat awkwardly on his frame — too big at the shoulders, too loose at the waist, as if whoever gave it him hoped he would grow into it. 
 
 I stilled. 
 
@@ -217,9 +229,9 @@ A quick flash — paper towels in an upturned fist. A sink. Those startled doe e
 
 *Oh.* 
 
-*The wrong place, wrong door lad.*
+I’d stood in the ladies’ and looked straight at him, and my brain hadn’t filed him as anyone from class because I'd never registered him as a *person* in class, just a space people avoided. The held-back boy, the one who re-did Year 11 because algebra had eaten him alive the first time.
 
-I’d stood in the ladies’ and looked straight at him, and my brain hadn’t filed him as anyone from class because in class I never registered him as a person, just a space people avoided.
+*The wrong place, wrong door lad.*
 
 The efficiency of it was almost diabolical: I could observe the room arranging itself and never notice that there was someone being left outside that arrangement.
 
@@ -227,25 +239,9 @@ But I had seen him now.
 
 Properly.
 
-Mr. Greeves tapped the chalk like it had personally offended him. 
-
-“Alright. You’ve all had your practice test. Some of you have expressed your feelings about it. Today, you’re going to make sense of it.”
-
-A few kids chuckled — not because it was funny, but because it was socially expedient.
-
-“Pairs,” he said, underlining the word twice. “Pick a question from the set. Solve it. Then produce a one-page explanation that someone else can follow." He turned back to the class. " "If you can’t explain it, you don’t understand it.”
-
-Chairs scraped on the floor, the sound of the low panic of social arrangements. 
-
 I didn’t move. I didn’t need to. People came to me.
 
 I gave them my polite face and none of my answer. 
-
-My attention drifted to the back left, where Charlie sat. 
-
-He wasn’t particularly strange or unsightly. Yes, he was thin. And short — shorter than any of the boys, which seemed to bother them more than it bothered him. His uniform shirt sat awkwardly on his frame — too big at the shoulders, too loose at the waist, as if whoever gave it him hoped he would grow into it.
-
-I’d never noticed him in class. The held-back boy, the one who re-did Year 11 because algebra had eaten him alive the first time.
 
 Mr. Greeves stepped from behind his desk.
 
@@ -275,7 +271,7 @@ Mr. Greeves blinked. “Celeste?”
 
 I looked at him steadily. “I’m with Charlie.”
 
-One boy let out a single startled laugh, then glanced around to see whether anyone else had found it funny. A few girls exchanged looks and one of them whispered, not quietly enough, “Why would you do that?”
+One boy let out a single startled laugh, then glanced around, his awkward smile fading. A few girls exchanged looks and one of them whispered, not quietly enough, “Why would you do that?”
 
 I turned my head slightly but didn’t look at her. 
 
@@ -291,7 +287,7 @@ Mr. Greeves shrugged, satisfied.
 
 I walked my chair over to Charlie's desk.
 
-He blinked, and then, his face went wide-eyed and open-mouthed. 
+He blinked, his face all wide-eyed and open-mouthed. 
 
 Recognition.
 
@@ -306,6 +302,8 @@ I placed my notebook on the desk between us and looked at the question set.
 “I—" He looked down. The page might as well have been written in smoke.
 
 Finally, he collected himself, his eyes moving over the page the way someone looks for the familiar.
+
+---
 
 I watched him unconsciously shift his notebook — carefully, aligning the corners of the paper with the desk edge. I glanced at the handwriting: neat, consistent, slanted slightly right, well-mannered. The diagrams on the page were so neat, they looked printed.
 
