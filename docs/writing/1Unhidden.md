@@ -303,21 +303,19 @@ I placed my notebook on the desk between us and looked at the question set.
 
 Finally, he collected himself, his eyes moving over the page the way someone looks for the familiar.
 
----
+I watched him unconsciously shift his notebook — carefully, aligning the corners of the paper with the desk edge. I glanced at the handwriting: neat, consistent, slanted slightly right, well-mannered. I noticed a diagram next to an equation that didn't require a diagram. I pointed at it.
 
-I watched him unconsciously shift his notebook — carefully, aligning the corners of the paper with the desk edge. I glanced at the handwriting: neat, consistent, slanted slightly right, well-mannered. The diagrams on the page were so neat, they looked printed.
+"Why?"
 
-“You’re pretty good at geometry, aren't you?”
+He gave a small shrug.
 
-His head came up with a twitch. “Sorry?”
+"I suck at equations."
 
-“Geometry. You're good at it. Your diagrams are very precise.”
+“But you’re okay at geometry?”
 
-His eyes searched mine, genuinely confused.
+“I’m — better at physics,” he said finally.
 
-“I’m —okay, I guess,” he said finally.
-
-“No, you’re better than okay.” I tapped the question set. “Go ahead — pick one with a diagram. A shape. Something that lives in space, not in a string of symbols.”
+“Cool.” I tapped the question set. “Go ahead — pick one with a diagram. A shape. Something that lives in space, not in a string of symbols.”
 
 He hesitated, then pointed with his pencil. 
 
