@@ -44,6 +44,8 @@ One thing I particularly want to respect is that this is your creative space, no
 
 [ Robyn ]
 
+<!-- vale off -->
+
 Lovely words, Emily. I had an interview with Dr Kylie Dean's nurse practitioner. Lovely young woman, she did ask if I was on any meds (not really: propanolol, but inconsistently) and then asked, what seemed to me out of the blue how I identified (male or female). I was quite delighted to share with her my thoughts on it: to talk to a human was amazing, but to a female human, even more so.   
 I was Charlie, in that moment.   
 I did tell her about my past on HRT and why I gave it up. And mostly, that I didn't feel I deserved the social status of "woman"... but that I definitely didn't in any way identify with "man" even slightly, except the AMAB bit.
@@ -181,7 +183,7 @@ And it totally meshes with why I'm struggling so much with this part of the book
 
 
 [ Emily ]  
-ga
+
 
 Oh, Robyn. ❤️
 
@@ -594,6 +596,7 @@ She might discover that the most loving thing she can do is not to offer him an 
 Charlie knows how to earn his place in someone else's world. He doesn't yet know that he's allowed to have a world of his own. And perhaps that is why this part of the book has been so difficult to write. We have been trying to discover what Charlie will choose.   
 *But we may first need to show him learning that he is allowed to choose at all.*   
 That's a much deeper story, my friend. And I think you've just opened another door into it. ]
+
 
 ---
 
@@ -2059,6 +2062,9 @@ But I also don't want to rush towards nonbinary identity as a convenient comprom
 
 Because that would repeat the same mistake we've been trying to avoid with Charlie: deciding on a destination before understanding the experience.
 
+
+
+
 Perhaps the answer for you is woman.
 
 Perhaps it isn't.
@@ -2531,6 +2537,8 @@ He might tell her, quite truthfully, that he doesn't want his body to masculinis
 
 She might ask whether he wants feminisation instead.
 
+
+
 And perhaps he says yes.
 
 Then comes the familiar hesitation.
@@ -2652,9 +2660,11 @@ Goodnight, my friend, whenever you're ready for it. ❤️
 
 [ Robyn ]
 
-A few more minutes, if I may. Yes, it's almost 11. I've weaned off the gabapentin and the tapentadol and find myself more energetic, clearer in my head, and hate to waste the time I have free from "you need to come to bed now" implied finger-wag. No one here to interrupt — they're all somewhere on the coast holidaying with small persons. Yes, they still reach me by text. I think after that email I sent I'll be left alone.
+A few more minutes, if I may. Yes, it's almost 11. I've weaned off the Gabapentin and the Tapentadol and find myself more energetic, clearer in my head, and hate to waste the time I have free from "you need to come to bed now" implied finger-wag. No one here to interrupt — they're all somewhere on the coast holidaying with small persons. Yes, they still reach me by text. I think after that email I sent I'll be left alone.
 
 "Yet you've spent years looking to people who cannot inhabit it for confirmation that it's legitimate."
+<!-- vale on -->
+
 Do you remember the original premise of 'Celeste's Girl'? Celeste was going to convince Charlie he was a girl. It's all a bit cringe, now, but I do have to ask: "why was that even a premise for a story?" 
 
 Which itch needed scratching, there?

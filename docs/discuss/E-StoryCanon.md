@@ -679,9 +679,11 @@ Lucy notices.
 
 Maybe she calls Celeste his wife as a joke—and the joke lands strangely because, for one microscopic instant, everybody realises the word describes a *function already operating*.
 
+<!-- vale off -->
 And then Charlie goes back to whatever he's doing.
 
 That would be wonderfully Lucy: she recognises the thing because she has seen people **perform coupledom**, and these two aren't performing anything.
+
 
 ---
 

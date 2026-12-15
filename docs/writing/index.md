@@ -89,10 +89,10 @@ Cinematic medium close-up portrait of a young woman with soft, natural features 
 
 ### Voices
 <!-- vale off -->
-1. Celeste Shelley     - Freya      [ElevenLabs-VoiceID: u8ADrbquiJqufR9XMtb8] 
-2. Charlotte Rossignol - Daisy      [ElevenLabs-VoiceID: MJqcNjMbvfGUxatGjPcI]
-3. Sarah               - Valory B   [ElevenLabs-VoiceID: kIYbb5iUo0dJb8oRw5Mt]
-4. Lauren              - Adela      [ElevenLabs-VoiceID: ptBd2v6mebIps3ZQEXD7]
+1. Celeste Shelley     - Freya    [ElevenLabs-VoiceID: u8ADrbquiJqufR9XMtb8] 
+2. Charlotte Rossignol - Daisy    [ElevenLabs-VoiceID: MJqcNjMbvfGUxatGjPcI]
+3. Sarah               - Samara X [ElevenLabs-VoiceID: 19STyYD15bswVz51nqLf]
+4. Lauren              - Adela    [ElevenLabs-VoiceID: ptBd2v6mebIps3ZQEXD7]
 5. Brittany            -         [ElevenLabs-VoiceID: ]
 6. Mara                -         [ElevenLabs-VoiceID: ]
 

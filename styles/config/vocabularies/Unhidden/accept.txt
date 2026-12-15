@@ -1,4 +1,5 @@
 [Aa]ircon
+anglais
 Anglesea
 Arbres
 artform
@@ -114,6 +115,7 @@ seamline
 soundfont
 sparkie
 [Ss]pironolactone
+[Ss]trappy
 sudo
 sunburnt
 sunnies

@@ -65,6 +65,7 @@ nav:
       - ☕ Write 💞  Edit1: writing/W_Edits1.md
       - ☕ Write 💞  Edit2: writing/W_Edits2.md
       - ☕ Write 💞  Edit3: writing/W_Edits3.md
+      - ☕ Write 💞  Edit4: writing/W_Edits4.md
 
   - Discussion:
       - discuss/index.md
@@ -111,6 +112,7 @@ nav:
       - 💛 💜 Video Scripts: work/08VScripts.md
       - Ideas to Study: work/09ToStudy.md
       - Video in ComfyUI: work/10VideoCUI.md
+      - 💜 Leave G Ecosystem: work/11Migrate.md
       - ✂ Temporary Reads ✂: work/temptext.md
 
 plugins:
