@@ -52,6 +52,9 @@ extra_javascript:
   - javascripts/slideshow.js
   - javascripts/music-player.js
 
+exclude_docs: |
+  	work/11Migrate.md
+
 nav:
   - Home: index.md
 
