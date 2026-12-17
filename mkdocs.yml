@@ -10,6 +10,7 @@ validation:
 not_in_nav: |
   /includes/image-references.md
   /includes/W_DiscussT.md
+  /work/11Migrate.md
 
 theme:
   name: material
@@ -110,9 +111,8 @@ nav:
       - Domains Transferring: work/05DomXfer.md
       - Banners-Website Misc: work/06Banners.md
       - 💛 💜 Video Scripts: work/08VScripts.md
-      - Ideas to Study: work/09ToStudy.md
+      - 💛 💛 Ideas to Study: work/09ToStudy.md
       - Video in ComfyUI: work/10VideoCUI.md
-      - 💜 Leave G Ecosystem: work/11Migrate.md
       - ✂ Temporary Reads ✂: work/temptext.md
 
 plugins:

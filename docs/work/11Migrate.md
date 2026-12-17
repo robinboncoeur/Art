@@ -53,6 +53,8 @@
 | 26.12.14 | OpenAI           | (robinseahahn)    | email | Migrated, new PW, new Auth      |
 | 26.12.15 | ING              | (robinseahahn)    | email | Migrated                        |
 | 26.12.15 | Steinberg-Dorico | (robinseahahn)    | 2FA   | Migrated                        |
+| 26.12.17 | ElevenLabs       | (robinseahahn)    | email | In Process                      |
+| 26.12.17 | Artisti Coffee R | (robinseahahn)    | email | Migrated                        |
 
 <!-- vale on -->
 
@@ -60,6 +62,15 @@
 
 celestesgrl@proton.me
 
+
+<hr class="section-break strong" />
+
+
+
+
+## Check This
+
+* [https://myaccount.google.com/connections](https://myaccount.google.com/connections)
 
 <hr class="section-break strong" />
 
@@ -81,3 +92,13 @@ celestesgrl@proton.me
 <hr class="section-break strong" />
 
 <!-- vale off -->
+
+
+Identifier	Value
+Manufacturer	Delta Electronics
+Delta model	KDB06105HCA04AEM
+Printed part number	610-0219
+Apple service part	923-00536
+MacBook	A1398, Mid 2015
+Voltage	5V
+Current	0.40A
