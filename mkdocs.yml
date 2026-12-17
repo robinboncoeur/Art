@@ -10,7 +10,7 @@ validation:
 not_in_nav: |
   /includes/image-references.md
   /includes/W_DiscussT.md
-  /work/11Migrate.md
+
 
 theme:
   name: material
@@ -51,9 +51,6 @@ extra_css:
 extra_javascript:
   - javascripts/slideshow.js
   - javascripts/music-player.js
-
-exclude_docs: |
-  	work/11Migrate.md
 
 nav:
   - Home: index.md

@@ -237,7 +237,7 @@ And knowing Celeste, I suspect the latter might trouble her considerably more th
 
 
 
-<!-- Images References -->
+<!-- Images References  https://i5seabrae.tail0f8972.ts.net/  -->
 --8<-- "includes/image-references.md"
 🌷
 <hr class="section-break strong" />
