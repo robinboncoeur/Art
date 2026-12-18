@@ -213,10 +213,57 @@ Charlie picked them up.
 
 "I know these! They're Bree's."
 
+"Pirate pants."
 
+"Yep. Pretty sure I know why they failed."
 
+Mara wore her customary look for when she was going to cite policy.
 
+"Mara doesn't seem to think so," I said.
 
+Mara didn't have to repeat herself. Charlie grabbed his notebook and the trousers, and stuck a pen behind his ear.
+
+"Hope she's in a good mood," he said as he left.
+
+---
+
+When he returned, he was wearing a palace gown and a resigned expression.
+
+"Where are the trousers?" Mara asked.
+
+"On Bree. I fixed them on the spot." His lips formed a thin line. "And wrote everything down. Then Sarah's replacement—"
+
+"Wanted her dress fixing?"
+
+"No, she asked me a question. In French. We got to talking, next thing I know, I'm in this gown showing her how to do it up and—" He bit his lip.
+
+We waited. Mara, patiently. Me, a little less so.
+
+"Look, Bree's a larrikin," he began lamely.
+
+"Where are your things?"
+
+"Bree has them."
+
+Just then, the door burst open, the way it always did for either Graham or Bree. Bree's grin faded slightly at the look on Mara's face, then she sidled up to Charlie.
+
+"I really didn't think you'd actually do it, Charlie!"
+
+"I needed to get back to work," he replied.
+
+"Costumes are not for play." Mara's tone was less cold than I thought it would be.
+
+Bree's face went a bit red. She handed Charlie his things, whose mouth had gone sideways.
+
+"Sorry, Charlie," she murmured. And, couldn't help herself. "You do look good in that gown, mate. Better than Claudine, I reckon."
+
+"She fills it out better, though."
+
+"And plods along like she's pulled a night shift at the steel mill." SHe caught a look at Mara's face. "Can't be talking to you all day!" she said airily and waltzed out the door.
+
+I watched Charlie head for the changing area.
+
+He didn't plod.
 
 
 
