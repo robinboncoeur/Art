@@ -3,6 +3,7 @@
 
 <hr class="section-break strong" />
 
+
 ---
 
 People always assumed that because I was blonde, I must be a pampered princess. A hair-salon devotee, never missing a chance for a manicure or pedicure.
@@ -190,6 +191,7 @@ Something he might want for himself.
 Perhaps that alone is enough to keep her awake.
 I'd quite like to explore this from Celeste's side rather than immediately returning to Charlie's psychology.
 Celeste has lived with her appearance all her life. She knows the work involved in maintaining her hair. She knows how to dress herself, how to present herself, how to achieve a particular effect. 
+
 
 
 <hr class="section-break strong" />
