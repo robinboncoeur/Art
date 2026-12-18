@@ -177,25 +177,45 @@ He had described the woman at the bus stop in great detail. How she smelled, how
 
 During the testing, Charlie had moved... like Charlie.
 
-I suddenly realised that something about it was actually a bit odd.
+I suddenly realised that something about all this was actually a bit odd.
 
-What was odd was that it had *not* ever occurred to me that Charlie's movement in the dress looked— *normal*.
+And that was: Charlie's movement in the dress looked— *normal*.
 
-It must be said: Charlie moved like a tester. 
+This was something that had *never* occurred to me. 
+
+Now, Charlie *moved* like a tester. 
 
 This was true. 
 
-But he moved like being in a dress — a plaace gown — was completely natural. 
+But he moved like being in a dress — a plaace gown — was completely natural. No angular motion, or awkwardness. His body flowed naturally, gently, respectfully within the garment.
 
-He wasn't a boy in a dress, with the expected angular movement and blokey awkwardness.
+It didn't fight the dress: it accomodated.
 
-His body flowed naturally, gently, respectfully within the garment. It didn't fight the dress: it accomodated.
+*Why hadn't I noticed that before?*
 
-He opened the curtain and slowly approached me.
+I watched him open the curtain and slowly approached me.
 
-"Were we only testing that one?"
+"Are we only testing that one?"
 
-"No, we're also in second stage with the riding habit. I was hoping Sarah could get here in time: we need to silhouette to do the outfit justice." I glanced ruefully down at my chest. "I'll just have to do, I suppose."
+"No, we're also in second stage with the riding habit. I was hoping Sarah could get here in time: we need her silhouette to do the outfit justice." I glanced ruefully down at my chest. "I'll just have to do, I suppose."
+
+"Mara doesn't seem to think so," Charlie said gently.
+
+I heard Mara's voice behind me.
+
+"That's right. I don't."
+
+She pointed at the repair table.
+
+"Some bloke dropped those trousers off yesterday. He was in a hurry and didn't leave any information about what failed."
+
+Charlie picked them up.
+
+"I know these! They're Bree's."
+
+
+
+
 
 
 
