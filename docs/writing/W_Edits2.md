@@ -5,7 +5,197 @@
 
 
 
-## 
+## It Won't Parse
+
+[ *Celeste* ]
+
+It wasn't making sense.
+
+In the car, I did my usual nonchalant reaction whenever Charlie did or said something out of the ordinary. Like when he wanted to try Leah's hairstyle. Just a bit of fun, right? 
+
+The meds he'd put himself on was a bit more than just unusual, so I wasn't going to be as chill about it: meds are meds, after all.
+
+But this evening's discussion in the car?
+
+I lay in my bed and stared up at the darkness.
+
+"Cool."
+
+That's all I could think of to say.
+
+'Cool', because his reaction to the woman at the bus stop couldn't be interpreted as anything dangerous, that I could tell.
+
+He envied her. 
+
+Whatever. 
+
+Cool.
+
+I turned over on my side.
+
+It just wasn't making sense.
+
+So, what *did* I know?
+
+He was infatuated with me. That hadn't changed. I saw the look in his eyes.
+
+I knew that look.
+
+Or did I?
+
+A curlew cried in the darkness, insistent, desperate.
+
+Did Charlie envy me?
+
+Was that the look?
+
+---
+
+I woke up a bit out of sorts. I hadn't slept well.
+
+Charlie was in the kitchenette. I heard the bubbling of water boiling, and the kettle give a cheery ding.
+
+"Coffee?"
+
+I grimaced. How did he know?
+
+"Yes, please."
+
+His hair was tidily plaited and tied back. 
+
+I studied his face.
+
+I had to ask.
+
+"When was the last time you shaved?"
+
+He carefully set the steaming cup in front of me. Tilted his head slightly.
+
+"Never?" His face said: 'curious about that question'.
+
+I knew I was prying, but couldn't help myself.
+
+"Really?"
+
+"Yes, really."
+
+I was in a topical cul-de-sac. I studied my cup.
+
+Unexpectedly, Charlie spoke.
+
+"Why do you ask?"
+
+I gave a non-commital shrug.
+
+"Just wondering."
+
+The ride to work was quiet.
+
+We were just pulling up to Wardrobe when he said:
+
+"I'm sorry if I weirded you out last night in the car crapping on like I did."
+
+I turned the key to kill the engine and shook my head.
+
+"Don't apologise, Charlie."
+
+"But—"
+
+"You weren't 'crapping on', okay?" 
+
+His eyes widened at the irritation in my voice. He nodded quietly and grabbed his messenger bag.
+
+The autumn wind blew my skirt around my thighs as we walked to the front door. I could feel his eyes on me.
+
+Envy?
+
+He held the door for me as we entered. 
+
+Mara was at her table, cutting woollen material. She tipped her head at me.
+
+"Glad you two are early. Lucy's got the flu and won't be in. So, you and Charlie will be working together to test the palace gowns."
+
+She went over to the rails holding all of last week's work and pulled a gown off its hanger.
+
+"Lucy said Lily had an issue with the bodice on this one."
+
+"Did she say—"
+
+"She couldn't," Mara cut in. "You know Lily."
+
+Yes. 
+
+I did.
+
+Great smile.
+
+Bubbly personality.
+
+But definitely not a tester.
+
+I examined the bodice. Lily was only small, not much taller than Charlie. And slender, nymph-like.
+
+Mara and I exchanged glances.
+
+And turned to Charlie.
+
+"Full report," Mara said as she handed the gown to him.
+
+His eyes flicked from her to me, the look on his face asking 'why me'.
+
+"You're shaped more like Lily than I am," I told him. Besides his ears going slightly pink, he didn't seem much bothered, but when to the testing area. A minute or so later he emerged still doing up the lacing.
+
+I shook my head.
+
+"You forgot to put on the chemise first."
+
+"Oh. Oops."
+
+I handed him one lying on the testing table.
+
+"Chop-chop."
+
+The curtain closed behind him with a crisp 'snick'.
+
+He wasn't long opening the curtain again.
+
+I stared at him. Too long.
+
+"What?"
+
+"Nothing." I pointed up. "Lift your arms."
+
+He moved. And explained.
+
+And I wrote.
+
+I wrote what he told me. But my own thoughts kept crowding in.
+
+When we were finished, I sat with my thoughts as he got changed.
+
+He had described the woman at the bus stop in great detail. How she smelled, how she was dressed, and crucially, how she moved.
+
+During the testing, Charlie had moved... like Charlie.
+
+I suddenly realised that something about it was actually a bit odd.
+
+What was odd was that it had *not* ever occurred to me that Charlie's movement in the dress looked— *normal*.
+
+It must be said: Charlie moved like a tester. 
+
+This was true. 
+
+But he moved like being in a dress — a plaace gown — was completely natural. 
+
+He wasn't a boy in a dress, with the expected angular movement and blokey awkwardness.
+
+His body flowed naturally, gently, respectfully within the garment. It didn't fight the dress: it accomodated.
+
+He opened the curtain and slowly approached me.
+
+"Were we only testing that one?"
+
+"No, we're also in second stage with the riding habit. I was hoping Sarah could get here in time: we need to silhouette to do the outfit justice." I glanced ruefully down at my chest. "I'll just have to do, I suppose."
 
 
 
