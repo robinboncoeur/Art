@@ -355,6 +355,11 @@ You will need to add the following to your custom CSS page:
 
 ✈️ 🕊️ 🌫️ 🌿 🌷 🪜 ☕ 🧠 💻 ꧁ 🪷 🌷 🌸 🌺 🦩 ꧂ 🧺 🔐 💼 💻 💎 🩱 🥻✂ 🩸 💧 ❦  …
 
+Running Framepack via ssh tunneling
+ssh -N -o ExitOnForwardFailure=yes -L 127.0.0.1:7866:127.0.0.1:7866 robyn@192.168.0.201
+
+view http://127.0.0.1:7866 on your system
+
 😄 🧵 💛 👭 💞 🖤 🍓 🌶 🚪 🔑 🛋 🫧 🌩 🌧 🧵 🪡 👗 👚 👜 👠 🩰 💄 💋 🎻 📒  🚺  — —
 
 /-->

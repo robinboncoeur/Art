@@ -110,8 +110,20 @@ Cinematic medium close-up portrait of a young woman with soft, natural features 
 ✈️ 🕊️ 🌫️ 🌿 🌷 🪜 ☕ 🧠 💻 ꧁ 🪷 🌷 🌸 🌺 🦩 ꧂ 🧺 🔐 💼 💻 💎 🩱 🥻✂ 🩸 💧👟 🎼 …
 😄 🧵 💛 👭 💞 🖤 🍓 🌶 🚪 🔑 🛋 🫧 🌩 🌧 🧵 🪡 👗 👚 👜 👠 🩰 💄 💋 🎻 📒  🚺 ❤
 
+=== [ Key Commands ] ===
+
 rsync -avh --progress --exclude='.DS_Store' ~/Desktop/toserver/ i5Seabrae:~/seamedia/public/audio/cg/
 
+ssh robyn@192.168.0.201
+
+cd /Users/robyn/Sites/art && git pull
+
+cd /Users/robyn/Sites/art && ./publish.sh update "image-references" 
+
+
+
+
+Test Content
 
 
 The rain had stopped before dawn, leaving the old road silver beneath the moon. Mara tightened her cloak and listened. Somewhere beyond the pines, a bell rang once, then fell silent.
