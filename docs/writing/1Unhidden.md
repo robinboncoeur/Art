@@ -8910,11 +8910,7 @@ His mouth went sideways.
 
 "She fills it out better, though."
 
-"And plods along like she's pulled a night shift at the steel mill.
-
-She noticed Mara's face hadn't softened.
-
-"Welp, can't be talking to *you* all day!" she said airily and waltzed out the door.
+"And plods along like she's pulled a night shift at the steel mill." She noticed Mara's face hadn't softened. "Welp, can't be talking to *you* all day!" she said airily and waltzed out the door.
 
 I watched Charlie head for the changing area.
 
