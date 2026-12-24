@@ -8623,7 +8623,7 @@ The bus roared as it pulled away from us.
 
 
 
-## 36 [It Won't Parse](W_Edits2.md)
+## 36 It Won't Parse
 
 
 <div class="music-card music-card--with-art">
@@ -8642,9 +8642,283 @@ Time of year: Mid November (closing down on Celeste's birthday, the 21st)
 -->
 
 
-[*Being Written...* 2nd-Dec-2026](W_Edits2.md)
+[ *Celeste* ]
 
+It wasn't making any *sense*.
 
+In the car, I gave my usual reaction to whatever Charlie did or said out of the ordinary.
+
+Like when he wanted to try Leah's hairstyle.
+
+Just a bit of fun, right? 
+
+The reason he'd put himself on meds was a bit more than just unusual, so I wasn't going to be as chill about it: meds are meds, after all.
+
+But this evening's discussion in the car?
+
+I lay in my bed and stared up at the darkness.
+
+"Cool."
+
+That's all I could think of to say.
+
+'Cool', because his reaction to the woman at the bus stop wasn't troubling.
+
+Not really.
+
+So he envied her. 
+
+Whatever. 
+
+*Cool*.
+
+I turned over on my side.
+
+It wasn't making any *sense*, though.
+
+Alright, so what *did* I know?
+
+I knew he was infatuated with me. That hadn't changed.
+
+I saw that look in his eyes.
+
+I knew that look.
+
+*Or did I*?
+
+A curlew cried in the darkness, insistent, desperate.
+
+Did Charlie envy *me*?
+
+Was *that* the look?
+
+---
+
+I woke up the next morning a bit out of sorts.
+
+Charlie was in the kitchenette. I heard the bubbling of water boiling, and the kettle give a cheery ding.
+
+"Coffee?"
+
+"Yes, please."
+
+His hair was tidily plaited and tied back. 
+
+I had to ask.
+
+"When was the last time you shaved?"
+
+He carefully set the steaming cup in front of me. Tilted his head slightly.
+
+"*Never*?" His face said: 'I'm a bit curious about that question'.
+
+I knew I was prying, but couldn't help myself.
+
+"Really?"
+
+"Yes, *really*."
+
+I was in a topical cul-de-sac.
+
+Unexpectedly, Charlie spoke.
+
+"Why do you ask?"
+
+I gave a non-committal shrug.
+
+"Ah, just wondering."
+
+The ride to work was quiet.
+
+---
+
+We were just pulling up to Wardrobe when he said:
+
+"I'm sorry if I weirded you out last night in the car crapping on like I did."
+
+I turned the key to kill the engine and shook my head.
+
+"Don't apologise, Charlie."
+
+"But—"
+
+"You weren't 'crapping on', okay?" 
+
+His eyes widened at the irritation in my voice. He nodded quietly and grabbed his messenger bag.
+
+The autumn wind blew my skirt around my thighs as we walked to the front door.
+
+I could feel his eyes on me.
+
+*Envy*?
+
+He held the door for me as we entered. 
+
+Mara was at her table, cutting woollen material. She tipped her head at me.
+
+"Glad you two are early. Lucy's got the flu and won't be in. So, you and Charlie will be working together to test the palace gowns."
+
+She went over to the rails with last week's work and pulled a gown off its hanger.
+
+"Lucy said Lily had an issue with the bodice on this one."
+
+"Did she identify—"
+
+"She couldn't," Mara cut in. "You know Lily."
+
+Yes. I did.
+
+Great smile. Bubbly personality. But definitely not a tester.
+
+I examined the bodice. Lily was only small, not much taller than Charlie. And slender, nymph-like.
+
+Mara and I exchanged glances.
+
+And turned to Charlie.
+
+"Full report," Mara said as she handed the gown to him.
+
+His eyes flicked from her to me.
+
+"You're shaped more like Lily than I am," I told him. His ears went slightly pink, but apart from that he didn't seem much bothered.
+
+A minute or so later he emerged still doing up the lacing.
+
+I shook my head.
+
+"You're meant to put the chemise on first."
+
+"Oh. *Oops*."
+
+"Chop-chop."
+
+The curtain closed behind him with a crisp 'snick'.
+
+He wasn't long opening the curtain again.
+
+I stared at him. Too long.
+
+*"What?"*
+
+"Nothing." I pointed. "Lift your arms."
+
+He moved.
+
+And explained.
+
+And I wrote.
+
+I wrote what he told me.
+
+But my own thoughts kept crowding in.
+
+When we were finished, I sat with my thoughts as he got changed.
+
+He had described the woman at the bus stop in great detail. How she smelled, how she was dressed, and crucially, how she moved.
+
+During the testing, Charlie had moved... like Charlie.
+
+I suddenly realised that Charlie's movement in the dress looked— *normal*.
+
+True, Charlie *moved* like a tester. 
+
+But he moved as though being in a dress was completely natural. No angular motion, or awkwardness. 
+
+His body flowed respectfully within the garment.
+
+It didn't fight the dress: it accommodated.
+
+*Why hadn't I noticed that before?*
+
+I watched him open the curtain and slowly approach me.
+
+"Is that it?"
+
+"No, we're also in second stage with the riding habit. I was hoping Sarah could get here in time: we need her silhouette to do the outfit justice." I glanced ruefully down at my chest. "I'll just have to do, I suppose."
+
+"Mara doesn't seem to think so," Charlie said gently.
+
+I heard Mara's voice behind me.
+
+"That's right. I don't."
+
+She pointed at the repair table.
+
+"Some bloke dropped those trousers off yesterday. He was in a hurry and didn't leave any information about what failed."
+
+Charlie picked them up.
+
+"I know these! They're *Bree's*."
+
+"Pirate pants."
+
+"Yep. Pretty sure I know why they failed."
+
+Mara wore her customary look for when she was going to cite policy.
+
+"Mara doesn't seem to think so," I said.
+
+Mara didn't have to repeat herself. Charlie grabbed his notebook and the trousers, and stuck a pen behind his ear.
+
+"Hope she's in a good mood," he said as he left.
+
+---
+
+When he returned, he was wearing a palace gown and a resigned expression.
+
+"Where are the trousers?" Mara asked.
+
+"On Bree. I fixed them on the spot." His lips formed a thin line. "And I wrote down everything about why they failed. And then Sarah's replacement—"
+
+I cut in.
+
+"She wanted her dress fixing?"
+
+"No, she asked me something in *French*. I guess Bree told her I speak French. Next thing I know, I'm in this gown showing her how to do it up and—"
+
+He bit his lip.
+
+We waited.
+
+Mara, patiently.
+
+Me, a little less so.
+
+"Look, Bree's a larrikin," he began lamely.
+
+"Where are your things?"
+
+"Bree has them."
+
+Just then, the door burst open, the way it always did for either Graham or Bree.
+
+Bree's grin faded slightly at the look on Mara's face, then she sidled up to Charlie.
+
+"I really didn't think you'd actually walk back to wardrobe wearing that gown, Charlie!"
+
+"I had to get back to work," he replied. "Besides, it needed reinforcing."  
+
+The look on Mara's face was less stern than I thought it would be.
+
+Nevertheless, Bree's face went a bit red. 
+
+She handed Charlie his things. 
+
+His mouth went sideways.
+
+"Sorry about pinching your stuff, Charlie," she murmured. And, couldn't help herself. "You do look good in that gown, mate. Better than Claudine, I reckon."
+
+"She fills it out better, though."
+
+"And plods along like she's pulled a night shift at the steel mill.
+
+She noticed Mara's face hadn't softened.
+
+"Welp, can't be talking to *you* all day!" she said airily and waltzed out the door.
+
+I watched Charlie head for the changing area.
+
+He didn't plod.
 
 <hr class="section-break strong" />
 
